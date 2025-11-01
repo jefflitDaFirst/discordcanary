@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Discord canary – Fan-Made Discord</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Discord canary</h1>
+    <p>A fan-made video calling app inspired by [discord]</p>
+  </header>
+
+  <section id="about">
+    <h2>About Discord canary</h2>
+    <p>Discord canary is an experimental, fan-created video calling app designed for simple, peer-to-peer communication. 
+       It was built by fans of [Original App Name] for educational and community use.</p>
+  </section>
+
+  <section id="features">
+    <h2>Features</h2>
+    <ul>
+      <li> Real-time video and audio calling</li>
+      <li> Better moderation and a welcoming community</li>
+      <li> 90% FASTER CONECTION</li>
+    </ul>
+  </section>
+
+  <section id="download">
+    <h2>Download</h2>
+    <p>Get the latest version of discord canary below:</p>
+    <a class="button" href="https://example.com/download.zip" download>Download EchoLink</a>
+    <p class="note">Fan-made project. Not affiliated with or endorsed by [discord].</p>
+  </section>
+
+  <section id="privacy">
+    <h2>Privacy Notice</h2>
+    <p>Discord canary does not collect, store, or transmit user data to any servers. 
+       All video calls are made directly between devices for maximum privacy.</p>
+  </section>
+
+  <footer>
+    <p>© 2025 discord canary | Fan Project | official Release</p>
+  </footer>
+</body>
+</html>
